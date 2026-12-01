@@ -1,6 +1,6 @@
 namespace inherintance.Models;
 
-sealed class LearningPlatform
+class LearningPlatform
 {
     public string Name {get;}
 
