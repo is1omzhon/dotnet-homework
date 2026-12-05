@@ -105,7 +105,7 @@ Console.WriteLine("TASK 8");
 
 var stockProduct = Data.Products
     .Where(p => p.Stock == 0);
-    
+
 foreach (var product in stockProduct)
 {
     Console.WriteLine($"Name: {product.Name}, Stock: {product.Stock}");
@@ -159,12 +159,12 @@ foreach (var group in grAverage)
 Console.WriteLine("\n-----------------------");
 Console.WriteLine("TASK 12");
 
-var idToDictin = Data.Products 
+var idToDictin = Data.Products
     .ToDictionary(p => p.Id, p => p.Name);
 
 if (idToDictin.ContainsKey(25))
     Console.WriteLine($"Id: 25, Name: {idToDictin[25]}");
-else 
+else
     Console.WriteLine("Id=25 topilmadi");
 
 Console.WriteLine("\n-----------------------");
@@ -185,13 +185,34 @@ var grByBrend = Data.Products
     {
         Brand = g.Key,
         Count = g.Count()
-    }).OrderByDescending(x => x.Count)
+    })
+    .OrderByDescending(x => x.Count)
     .Take(3).ToList();
 
-foreach(var item in grByBrend)
+foreach (var item in grByBrend)
 {
     Console.WriteLine($"Name: {item.Brand}, Count: {item.Count}");
 }
 
 Console.WriteLine("\n-----------------------");
 Console.WriteLine("TASK 15");
+
+var complexQuery = Data.Products
+    .Where(p => p.IsActive
+             && p.Price >= 200_000
+             && p.Price <= 5_000_000
+             && p.Stock > 0)
+    .OrderBy(p => p.Category)
+    .ThenByDescending(p => p.Price)
+    .Select(p => new
+    {
+        p.Name,
+        p.Category,
+        p.Price
+    })
+    .ToList();
+
+foreach (var item in complexQuery)
+{
+    Console.WriteLine($"Name: {item.Name}, Category: {item.Category}, Price: {item.Price}");
+}

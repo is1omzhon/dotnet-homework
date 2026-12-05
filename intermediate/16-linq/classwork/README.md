@@ -68,3 +68,47 @@ guruhlash, agregatsiya va dictionary operatsiyalarini bajarish.
 | Tekshiruv | `Any`, `All`, `Contains` |
 | Bitta element | `First`, `FirstOrDefault`, `Single`, `SingleOrDefault` |
 
+## Task 1
+![1 Programma ishlashi](assets/task_1.gif)
+
+## Task 2
+![2 Programma ishlashi](assets/task_2.gif)
+
+## Task 3
+![3 Programma ishlashi](assets//task_3.gif)
+
+## Task 4
+![1 Programma ishlashi](assets/task_4.gif)
+
+## Task 5
+![1 Programma ishlashi](assets/task_5.gif)
+
+## Task 6
+![6 Programma ishlashi](assets/task_6.gif)
+
+## Task 7
+![1 Programma ishlashi](assets/task_7.gif)
+## Task 7_1
+![1 Programma ishlashi](assets/task_7_1.gif)
+## Task 8
+![1 Programma ishlashi](assets/task_8.gif)
+## Task 9
+![1 Programma ishlashi](assets/task_9.gif)
+
+## Task 10
+![1 Programma ishlashi](assets/task_10.gif)
+
+## Task 11
+![1 Programma ishlashi](assets/task_11.gif)
+
+## Task 12
+![1 Programma ishlashi](assets/task_12.gif)
+
+## Task 13
+![1 Programma ishlashi](assets/task_13.gif)
+
+## Task 14
+![1 Programma ishlashi](assets/task_14.gif)
+
+## Task 15
+![1 Programma ishlashi](assets/task_15.gif)
