@@ -53,15 +53,6 @@ aniq va tushunarli qayta ishlashni mashq qilish.
 - **Bo'sh `catch`** — ❌ **hech qachon**
 - **Custom exception** — `Exception` dan voris, `*Exception` bilan tugaydi
 
-### Custom exception — 3 constructor
-```csharp
-public class MyException : Exception
-{
-    public MyException() { }
-    public MyException(string message) : base(message) { }
-    public MyException(string message, Exception inner) : base(message, inner) { }
-}
-
 ### 1
 ![1 Programma ishlashi](Assets/task_1.gif)
 
