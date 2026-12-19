@@ -45,4 +45,17 @@ xatolar va task tracker.
 
 
 ### Loyihani iwka tushirish
-![10 Programma ishlashi](assets/tasks.gif)
+![1,2,3 Programma ishlashi](assets/tasks.gif)
+
+
+### 4
+![1,2,3 Programma ishlashi](assets/task_4.gif)
+
+### 5
+![5 Programma ishlashi](assets/task_5.gif)
+
+### 6
+![6 Programma ishlashi](assets/task_6.gif)
+
+### 7
+![7 Programma ishlashi](assets/task_7_1.gif)
